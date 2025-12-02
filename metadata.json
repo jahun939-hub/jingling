@@ -1,0 +1,5 @@
+{
+  "name": "Cocos Sprite Animator Tool",
+  "description": "A developer tool to preview 16-frame sprite sheet animations and generate ready-to-use Cocos Creator 3.x TypeScript components.",
+  "requestFramePermissions": []
+}
